@@ -1,15 +1,14 @@
 # Data Analysis Portfolio
 
 ## About
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacques-hervochon-27448898/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-CBBFAE?style=flat&logo=googlechrome&logoColor=white)](https://jacqueshervochon.carrd.co/)98iuo
 
-Hi there! I'm Jacques, a Senio Data Analyst with a background in computer science analytics. I'm passionate about translating data into meaningful insights, and love building automated business intelligence tools.  
+I'm Jacques, a Senior Data Analyst | Analytics Engineer with a background in computer science analytics. I'm passionate about translating data into meaningful insights, **using SQL and dbt for data modelling, and BI tools to deliver insight-driven data solutions**. 
 
-**With over 7 years of experience in data analytics across multiplies countries, I help companies create dashboards that support cross-team decision-making** and perform ad-hoc analyses to guide business strategy (SQL, Power BI, Metabase, Looker Studio).
+I'm recently specialised in **developing YAML-driven dashboard** with Evidence Core, creating **code-based analytics solutions** that integrate directly into dbt workflows.
 
-I love traveling and meeting new people around the globe. Experiencing new cultures allows me to be in touch with different ways of life and mindsets.
-
-Want to connect? Just book a time [here](https://calendly.com/jacqueshervochon/30min) and let's chat! 
-
+I've worked across media (TV and Radio), mobile gaming, travel and healthcare, supporting business growth and decision-making.
 
 ## Porfolio projects
 Take a look at the data analytics projects below, each paired with the technology stack used for each case.
