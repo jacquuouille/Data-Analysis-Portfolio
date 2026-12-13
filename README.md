@@ -2,7 +2,7 @@
 
 ## About
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacques-hervochon-27448898/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-CBBFAE?style=flat&logo=googlechrome&logoColor=white)](https://jacqueshervochon.carrd.co/)98iuo
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-CBBFAE?style=flat&logo=googlechrome&logoColor=white)](https://jacqueshervochon.carrd.co/)
 
 I'm Jacques, a Senior Data Analyst | Analytics Engineer with a background in computer science analytics. I'm passionate about translating data into meaningful insights, **using SQL and dbt for data modelling, and BI tools to deliver insight-driven data solutions**. 
 
